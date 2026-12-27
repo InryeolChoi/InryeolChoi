@@ -25,6 +25,16 @@ Infra        : GCP, AWS, PostgreSQL
 UI/UX        : Next.js, SwiftUI
 ```
 
+## Selected Projects
+
+| Project | What it does |
+| --- | --- |
+| [OakDB](https://github.com/InryeolChoi/Oakdb) | A small SQL database that supports concurrent writes and serves remote clients. |
+| [Breakdoze](https://breakdoze.com/) | A browser-based 3D getaway where a dice roll picks a destination to explore. |
+| [Inchoi Blog](https://inquieto.dev/) | A technical blog and learning archive covering software development, computer science, data, and math. |
+| [AgentTrap](https://github.com/InryeolChoi/agenttrap) | A game that tests whether AI agents can resist prompt injection while accurately summarizing emails. |
+| [ft_malloc](https://github.com/InryeolChoi/ft_malloc) | A custom heap allocator that allocates, frees, and resizes memory and reports its allocation state. |
+
 ## GitHub Contributions
 
 <a href="https://github.com/InryeolChoi?tab=overview">
