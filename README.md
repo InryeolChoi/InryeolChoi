@@ -34,6 +34,8 @@ UI/UX        : Next.js, SwiftUI
 | [Inchoi Blog](https://inquieto.dev/) | A technical blog and learning archive covering software development, computer science, data, and math. |
 | [AgentTrap](https://github.com/InryeolChoi/agenttrap) | A game that tests whether AI agents can resist prompt injection while accurately summarizing emails. |
 | [ft_malloc](https://github.com/InryeolChoi/ft_malloc) | A custom heap allocator that allocates, frees, and resizes memory and reports its allocation state. |
+| [ft_irc](https://github.com/ByteTalkers/FT_IRC) | An IRC server that lets users join channels and exchange messages in real time. |
+| [minishell](https://github.com/berryyogurt-minishell/42_minishell) | A small command shell that runs commands with pipelines, redirection, and built-ins. |
 
 ## GitHub Contributions
 
