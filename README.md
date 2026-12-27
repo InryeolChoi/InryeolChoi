@@ -1,16 +1,16 @@
-<h1 align="center">Inryeol Choi | 최인렬</h1>
+<h1>Inryeol Choi | 최인렬</h1>
 
-<p align="center">
+<p>
   <strong>Software Builder</strong><br>
   Backend / AI Agents / Systems
 </p>
 
-<p align="center">
+<p>
   <strong>Expand curiosity into code, systems, and value.</strong><br>
   호기심을 코드로, 시스템으로, 가치로.
 </p>
 
-<p align="center">
+<p>
   <a href="https://inryeolchoi.github.io/">Portfolio</a>
   · <a href="https://inquieto.dev/">Blog</a>
   · <a href="https://www.linkedin.com/in/inchoi0316/">LinkedIn</a>
@@ -28,7 +28,7 @@ UI/UX        : Next.js, SwiftUI
 ## Selected Projects
 
 | Project | What it does |
-| --- | --- |
+| :--- | :--- |
 | [OakDB](https://github.com/InryeolChoi/Oakdb) | A small SQL database that supports concurrent writes and serves remote clients. |
 | [Breakdoze](https://breakdoze.com/) | A browser-based 3D getaway where a dice roll picks a destination to explore. |
 | [Inchoi Blog](https://inquieto.dev/) | A technical blog and learning archive covering software development, computer science, data, and math. |
