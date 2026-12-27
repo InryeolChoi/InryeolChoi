@@ -30,8 +30,8 @@ UI/UX        : Next.js, SwiftUI
 | Project | What it does |
 | :--- | :--- |
 | [OakDB](https://github.com/InryeolChoi/Oakdb) | A small SQL database that supports concurrent writes and serves remote clients. |
-| [Breakdoze](https://breakdoze.com/) | A browser-based 3D getaway where a dice roll picks a destination to explore. |
-| [Inchoi Blog](https://inquieto.dev/) | A technical blog and learning archive covering software development, computer science, data, and math. |
+| [Breakdoze](https://github.com/InryeolChoi/breakdoze) | A browser-based 3D getaway where a dice roll picks a destination to explore. |
+| [Inchoi Blog](https://github.com/InryeolChoi/inchoi_blog) | A technical blog and learning archive covering software development, computer science, data, and math. |
 | [AgentTrap](https://github.com/InryeolChoi/agenttrap) | A game that tests whether AI agents can resist prompt injection while accurately summarizing emails. |
 | [ft_malloc](https://github.com/InryeolChoi/ft_malloc) | A custom heap allocator that allocates, frees, and resizes memory and reports its allocation state. |
 | [ft_irc](https://github.com/ByteTalkers/FT_IRC) | An IRC server that lets users join channels and exchange messages in real time. |
